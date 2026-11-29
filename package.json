@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@fontsource/chewy": "^5.3.0",
+    "@fontsource/fuzzy-bubbles": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "gsap": "^3.15.1",
+    "lucide-static": "^1.84.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
