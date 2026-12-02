@@ -3,3 +3,8 @@
 @import '@fontsource/chewy';
 
 @import "lucide-static/font/lucide.css";
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: fantasy --default, synthwave --prefersdark;
+}

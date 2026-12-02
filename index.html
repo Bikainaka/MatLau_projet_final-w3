@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fra">
+<html lang="fra" data-theme="fantasy">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,7 +34,7 @@
         <li><a>Item 3</a></li>
       </ul>
     </div>
-    <img src="./src/assets/images/logo.png" class="h-15" alt="">
+    <img src="./src/assets/images/logo.png" class="h-15 rounded-full" alt="">
   </div>
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
@@ -56,18 +56,41 @@
 
 <main>
 
-<h1>Accueil</h1>
+<!-- Hero -->
+
+<div class="hero bg-white">
+<img id="fond" class="z-1" src="./src/assets/images/hero-fond.png" alt="">
+<img id="millieu" class="z-2" src="./src/assets/images/hero-millieu.png" alt="">
+<img id="avant-plan" class="z-3" src="./src/assets/images/hero-avant_plan.png" alt="">
+</div>
+
+<!-- bouton itch.io -->
+ <div class="flex flex-col items-center justify-center h-screen gap-10">
+  <h1>Accueil</h1>
+
+<iframe height="167" width="552" src="https://itch.io/embed/5202821" frameborder="0"><a href="https://objetdiscret.itch.io/tai-fab-kitchen">Taiyaki Fabulous Test Kitchen by objetdiscret</a></iframe>
+</div>
+
+<!-- ballons -->
+<div >
+<img id="ballon-1" class="h-80 absolute z-10" src="./src/assets/images/ballon_normal.png" alt="">
+<img id="ballon-2" class="h-80 absolute z-10" src="./src/assets/images/ballon_normal.png" alt="">
+
+</div>
 
 </main>
     
 
 <footer class="footer sm:footer-horizontal bg-accent text-neutral-content p-10">
     
-<p>Projet étudiant réalisé par Prénom Nom. <br>
+<p>Projet étudiant réalisé par Mathilde Laurence. <br>
 Techniques d'intégration multimédia, Collège Montmorency. <br>
 Non affilié aux titulaires des droits.</p>
 
 </footer>
 
 </body>
+
+    <script type="module" src="/src/main.js"></script>
+
 </html>
