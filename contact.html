@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fra">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -58,10 +58,34 @@
 
 <h1>Accueil</h1>
 
+<!-- form -->
+<form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+
+  <label class="floating-label">
+    <span>Courriel</span>
+    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Sujet</span>
+    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Message</span>
+    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary">Envoyer</button>
+
+  <div id="retour-envoi" role="alert"></div>
+</form>
+
+
 </main>
     
 
-<footer class="footer sm:footer-horizontal bg-accent text-neutral-content p-10">
+<footer class="footer sm:footer-horizontal bg-blue-500 text-neutral-content p-10">
     
 <p>Projet étudiant réalisé par Mathilde Laurence. <br>
 Techniques d'intégration multimédia, Collège Montmorency. <br>

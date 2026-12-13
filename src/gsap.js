@@ -71,19 +71,33 @@ gsap.fromTo("#ballon-2",
 
     Draggable.create("#lapin", {
     type: "x,y",           // options : "x", "y" et ou "rotation"
-    bounds: ".main",        // ne sort pas de cette zone
+    bounds: ".graggable-objects",        // ne sort pas de cette zone
     inertia: true          // glisse un peu après le lâcher (InertiaPlugin)
   });
 
       Draggable.create("#chat", {
     type: "x,y",           // options : "x", "y" et ou "rotation"
-    bounds: ".main",        // ne sort pas de cette zone
+    bounds: ".graggable-objects",        // ne sort pas de cette zone
     inertia: true          // glisse un peu après le lâcher (InertiaPlugin)
   });
 
       Draggable.create("#glib-object", {
     type: "x,y",           // options : "x", "y" et ou "rotation"
-    bounds: ".main",        // ne sort pas de cette zone
+    bounds: ".graggable-objects",        // ne sort pas de cette zone
     inertia: true          // glisse un peu après le lâcher (InertiaPlugin)
   });
 }
+
+
+gsap.to(".contenu", {
+  xPercent: -285, // 4 panneaux : on recule de 3 panneaux sur 4, soit 75 %
+  ease: "none", // identique à linear
+  scrollTrigger: {
+    trigger: ".section",
+    start: "top top",
+    end: "+=6666", // l'animation termine quand 3333px ont été scrollé
+    pin: true, 
+    scrub: 1,
+    markers: true,
+  },
+});

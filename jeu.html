@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fra" data-theme="fantasy">
+<html lang="fr" data-theme="fantasy">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -57,8 +57,10 @@
 </header>
 
 <main class="main">
+<div class="graggable-objects">
+<h1 class=" p-24 text-xl absolute translate-x-330">LE MONDE DE GLIBO</h1>
+<p class="p-24 text-base absolute translate-x-330 translate-y-40">Monde rigolo et coloré où tu dois exploser des ballons</p>
 
-<h1 class="p-24">LE MONDE DE GLIBO</h1>
 
 <img id="lapin" src="/src/assets/images/object-lapin.png" class="absolute h-60 translate-x-330 translate-y-140" alt="">
 <img id="chat" src="/src/assets/images/object_chat-noir.png" class="absolute h-70 translate-150" alt="">
@@ -66,14 +68,113 @@
 
 
 <img src="/src/assets/images/hero-millieu.png" class="h-screen w-screen">
+</div>
 
 
+<section class="section">
+  <div class="contenu flex">
+    <img class="panneau h-screen grid" src="./src/assets/videos/gif_niv1.gif"></img>
+    <img class="panneau h-screen grid" src="./src/assets/videos/gif_niv2.gif"></img>
+    <img class="panneau h-screen grid" src="./src/assets/videos/gif_niv3.gif"></img>
+    <img class="panneau h-screen grid" src="./src/assets/videos/gif_niv4.gif"></img>
+  </div>
+</section>
 
+<!-- controles -->
+<div class="overflow-x-auto flex flex-col items-center justify-center h-screen">
+  <h1 class="text-xl">CONTROLES</h1>
+  <table class="table p-50">
+    <!-- head -->
+    <thead>
+      <tr>
+        <th></th>
+        <th>Name</th>
+        <th>Job</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- row 1 -->
+      <tr class="hover:bg-base-300">
+        <th>1</th>
+        <td>Cy Ganderton</td>
+        <td>Quality Control Specialist</td>
+      </tr>
+      <!-- row 2 -->
+      <tr class="hover:bg-base-300">
+        <th>2</th>
+        <td>Hart Hagerty</td>
+        <td>Desktop Support Technician</td>
+      </tr>
+
+     
+    </tbody>
+  </table>
+</div>
+
+<!-- origine du personnage -->
+<div class="flex flex-col items-center justify-center h-screen"> 
+
+<h1 class="m-25 text-xl">Glibo dans la vrai vie!</h1>
+
+<div class="grid grid-rows-1 gap-10">
+
+
+<div class="hover-3d">
+  <!-- content -->
+  <figure class="w-70 rounded-2xl">
+    <img src="./src/assets/images/glibo_clothes.jpg" alt="Tailwind CSS 3D card" />
+  </figure>
+  <!-- 8 empty divs needed for the 3D effect -->
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+<div class="hover-3d">
+  <!-- content -->
+  <figure class="w-70 rounded-2xl">
+    <img src="./src/assets/images/glibo_full.jpg" alt="Tailwind CSS 3D hover" />
+  </figure>
+  <!-- 8 empty divs needed for the 3D effect -->
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+<div class="hover-3d">
+  <!-- content -->
+  <figure class="w-70 rounded-2xl">
+    <img src="./src/assets/images/glibo_face.jpg" alt="Tailwind CSS 3D hover" />
+  </figure>
+  <!-- 8 empty divs needed for the 3D effect -->
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+</div>
+
+</div>
 
 </main>
     
 
-<footer class="footer sm:footer-horizontal bg-accent text-neutral-content p-10">
+<footer class="footer sm:footer-horizontal bg-blue-500 text-neutral-content p-10">
     
 <p>Projet étudiant réalisé par Mathilde Laurence. <br>
 Techniques d'intégration multimédia, Collège Montmorency. <br>
