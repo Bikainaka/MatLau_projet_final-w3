@@ -37,12 +37,6 @@ gsap.timeline({
       y: "-500vh", 
       opacity: 1,
       duration: 10,  
-      scrollTrigger: {
-        trigger: ".scene", 
-        start: "top 60%",
-        markers: true,
-        toggleActions: "restart none restart none",
-      }
     }
   )
 
@@ -56,13 +50,7 @@ gsap.fromTo("#ballon-2",
       y: "-500vh", 
       opacity: 1,
       duration: 9,  
-      scrollTrigger: {
-        trigger: ".scene", 
-        start: "top 60%",
-        markers: true,
-        toggleActions: "restart none restart none",
 
-      }
     }
   )
 
@@ -98,6 +86,5 @@ gsap.to(".contenu", {
     end: "+=6666", // l'animation termine quand 3333px ont été scrollé
     pin: true, 
     scrub: 1,
-    markers: true,
   },
 });

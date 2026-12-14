@@ -4,7 +4,14 @@
 
 @import "lucide-static/font/lucide.css";
 
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap');
+
+
 @import "tailwindcss";
 @plugin "daisyui" {
   themes: fantasy --default, synthwave --prefersdark;
+}
+
+* {
+  font-family: Fuzzy Bubbles;
 }
