@@ -17,42 +17,23 @@ gsap.timeline({
     trigger: ".scene",
     start: "top top",    // dès le premier coup de molette
     end: "bottom top",   // jusqu'à ce que la scène sorte par le haut
-    scrub: true
+    scrub: "true"
   }
 })
-  .to("#fond",       { yPercent: 50 })        // loin : descend beaucoup
-  .to("#milieu",     { yPercent: 25 }, "<")   // 👈 en même temps que le précédent
-  .to("#avant-plan", { yPercent: 5 },  "<")   // proche : descend peu
+  .to("#fond",       { yPercent: 120 })        // loin : descend beaucoup
+  .to("#millieu",     { yPercent: 70 }, "<")   // 👈 en même temps que le précédent
+  .to("#avant-plan", { yPercent: 5 }, "<")   // proche : descend peu
 
 
 
 
 
-  gsap.fromTo("#ballon-1",
-    {
-      y: "200", 
-      opacity: 1
-    },
-    {
-      y: "-500vh", 
-      opacity: 1,
-      duration: 10,  
-    }
-  )
+// ballons accueil
+gsap.timeline()
+  .to("#ballon-1", { y: "-500vh",  opacity: 1, duration: 9 })
+  .to("#ballon-2", { y: "-600vh",  opacity: 1, duration: 9}, "<")
+  .to("#ballon-3", { y: "-480vh",  opacity: 1, duration: 9}, "<")
 
-gsap.fromTo("#ballon-2",
-    {
-      y: "200", 
-      opacity: 1,
-      x: "50vw",
-    },
-    {
-      y: "-500vh", 
-      opacity: 1,
-      duration: 9,  
-
-    }
-  )
 
 
   // JEU
