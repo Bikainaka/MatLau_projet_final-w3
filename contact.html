@@ -25,15 +25,11 @@
       <ul
         tabindex="-1"
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
+        <li><a href="./index.html">Accueil</a></li>
         <li>
-          <a>Parent</a>
-          <ul class="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </li>
-        <li><a>Item 3</a></li>
+        <a href="./jeu.html">Jeu</a>
+      </li>
+        <li><a href="./contact.html">Contacts</a></li>
       </ul>
     </div>
     <img src="./src/assets/images/logo.png" class="h-15 rounded-full" alt="">
@@ -44,13 +40,14 @@
       <li>
         <a href="./jeu.html">Jeu</a>
       </li>
-      <li><a href="./contact.html">Contacts</a></li>
+      <li  class="bg-blue-100 rounded-2xl"><a href="./contact.html">Contacts</a></li>
     </ul>
   </div>
   <div class="navbar-end" class="flex gap-6">
-    <input type="checkbox" value="synthwave" class="toggle theme-controller" />
 
-    <a class="btn icon-eighth-notes"></a>
+     <a id="btn-lecture" class="btn icon-eighth-notes"></a>
+    <audio id="musique" src="./src/assets/audio/musique_menu.mp3"></audio>
+
   </div>
 </div>
 
@@ -58,11 +55,13 @@
 
 <main>
 
-<video src="./src/assets/videos/vid_niv3_mp4.mp4" class="absolute z-0 opacity-25 h-screen w-screen " alt="" autoplay muted loop playsinline></video>
+    <video src="./src/assets/videos/vid_niv3_mp4.mp4" class="absolute z-0 opacity-25 h-screen w-screen " alt="" autoplay muted loop playsinline></video>
+
 <!-- form -->
- <div class="flex flex-col items-center justify-center h-screen gap-10">
-  <h1 class="text-white">Contact</h1>
-<form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+ <div class="flex flex-col items-center justify-center h-screen gap-10 z-999">
+  <h1 class="text-white text-3xl">Contact</h1>
+  
+<form id="formulaire-contact" class="flex flex-col gap-4 w-1/3 h-1/3">
 
   <label class="floating-label">
     <span>Courriel</span>
@@ -79,7 +78,7 @@
     <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
   </label>
 
-  <button type="submit" class="btn btn-primary">Envoyer</button>
+  <button type="submit" class="btn btn-primary z-9999">Envoyer</button>
 
   <div id="retour-envoi" role="alert"></div>
 </form>
@@ -99,6 +98,7 @@ Non affilié aux titulaires des droits.</p>
 
 </footer>
 
+    <script type="module" src="/src/main.js"></script>
 
 
 </body>

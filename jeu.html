@@ -26,15 +26,11 @@
       <ul
         tabindex="-1"
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
+        <li><a href="./index.html">Accueil</a></li>
         <li>
-          <a>Parent</a>
-          <ul class="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </li>
-        <li><a>Item 3</a></li>
+        <a href="./jeu.html">Jeu</a>
+      </li>
+        <li><a href="./contact.html">Contacts</a></li>
       </ul>
     </div>
     <img src="./src/assets/images/logo.png" class="h-15 rounded-full" alt="">
@@ -42,16 +38,16 @@
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
       <li><a href="./index.html">Accueil</a></li>
-      <li>
+      <li  class="bg-blue-100 rounded-2xl">
         <a href="./jeu.html">Jeu</a>
       </li>
       <li><a href="./contact.html">Contacts</a></li>
     </ul>
   </div>
   <div class="navbar-end" class="flex gap-6">
-    <input type="checkbox" value="synthwave" class="toggle theme-controller" />
 
-    <a class="btn icon-eighth-notes"></a>
+    <a id="btn-lecture" class="btn icon-eighth-notes"></a>
+    <audio id="musique" src="./src/assets/audio/musique_menu.mp3"></audio>
   </div>
 </div>
 
@@ -84,7 +80,7 @@
 
 <!-- controles -->
 <div class="overflow-x-auto flex flex-col items-center justify-center p-30 bg-blue-200 ">
-  <h1 class="text-xl">CONTROLES</h1>
+  <h1 class="text-xl">CONTRÔLES</h1>
   <table class="table px-100">
     <!-- head -->
     <thead>

@@ -24,22 +24,18 @@
       <ul
         tabindex="-1"
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
+        <li><a href="./index.html">Accueil</a></li>
         <li>
-          <a>Parent</a>
-          <ul class="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </li>
-        <li><a>Item 3</a></li>
+        <a href="./jeu.html">Jeu</a>
+      </li>
+        <li><a href="./contact.html">Contacts</a></li>
       </ul>
     </div>
     <img src="./src/assets/images/logo.png" class="h-15 rounded-full" alt="">
   </div>
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
-      <li><a href="./index.html">Accueil</a></li>
+      <li class="bg-blue-100 rounded-2xl"><a href="./index.html">Accueil</a></li>
       <li>
         <a href="./jeu.html">Jeu</a>
       </li>
@@ -47,9 +43,10 @@
     </ul>
   </div>
   <div class="navbar-end" class="flex gap-6">
-    <input type="checkbox" value="synthwave" class="toggle theme-controller" />
 
-    <a class="btn icon-eighth-notes"></a>
+    <a id="btn-lecture" class="btn icon-eighth-notes"></a>
+    <audio id="musique" src="./src/assets/audio/musique_menu.mp3"></audio>
+    <audio id="UI-son" src="./src/assets/audio/bouton_ui.mp3"></audio>
   </div>
 </div>
 
@@ -73,8 +70,9 @@
   <p>Date de sortie: 4 décembre 2026</p> <br>
   <p>Plateformes: itch.io</p>
 
-<iframe width="552" height="167" src="https://itch.io/embed/5514819" frameborder="0" class="z-98"><a href="https://bikainaka.itch.io/le-monde-de-glibo">Le monde de Glibo by bikainaka</a></iframe>
+<iframe   width="552" height="167" src="https://itch.io/embed/5514819" frameborder="0" class="z-98"><a href="https://bikainaka.itch.io/le-monde-de-glibo" id="btn-UI">Le monde de Glibo by bikainaka</a></iframe>
 </div>
+
 </div>
 
 
